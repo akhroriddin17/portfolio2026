@@ -1,0 +1,11 @@
+# Auto detect text files
+* text=auto
+
+# Binary files
+*.mp4 binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.ico binary
+*.mov binary
